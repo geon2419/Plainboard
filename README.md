@@ -25,7 +25,7 @@ Images and download links point at https://plainboard.app so the file can stand 
 </p>
 
 <p align="center">
-  Text · Link · File · Image &nbsp;·&nbsp; Bookmarks &nbsp;·&nbsp; Free · Pro one-time
+  Text · Link · File · Image &nbsp;·&nbsp; Bookmarks &nbsp;·&nbsp; Free · Supporter one-time
 </p>
 
 <p align="center">
@@ -71,18 +71,19 @@ Use Plainboard when history is part of how you work: type and app filters, file 
 
 ## Pricing
 
-Start free. Buy Pro when you need more.
+Start free. Upgrade to Supporter when you need more.
 
-|           | Free              | Pro                        |
-| --------- | ----------------- | -------------------------- |
-| Bookmarks | Limited           | Up to 100                  |
-| History   | Limited retention | Up to 360 days             |
-| Devices   | 1 Mac             | Up to 3 macOS devices      |
-| Price     | Included          | **$18** one-time (was $39) |
+|           | Free           | Supporter              |
+| --------- | -------------- | ---------------------- |
+| Bookmarks | Up to 100      | Unlimited              |
+| History   | Up to 360 days | Unlimited retention    |
+| Export    | Up to 360 days | All recorded history   |
+| Devices   | —              | Up to 3 macOS devices  |
+| Price     | Included       | **$5** one-time        |
 
-Pro is not a subscription. It includes future macOS updates and upcoming features. After checkout you get a license key by email. 7-day refund, no questions asked: email [support@plainboard.app](mailto:support@plainboard.app) with the address used at checkout.
+Supporter is not a subscription. It includes future macOS updates and upcoming features. After checkout you get a license key by email. 7-day refund, no questions asked: email [support@plainboard.app](mailto:support@plainboard.app) with the address used at checkout.
 
-[View pricing](https://plainboard.app/pricing) · [Buy Plainboard Pro](https://plainboard.lemonsqueezy.com/checkout/buy/55a6ad4b-fd36-4e5d-8c41-501e2b339c3e?media=0&discount=0)
+[View pricing](https://plainboard.app/pricing)
 
 ## Languages
 
