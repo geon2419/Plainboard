@@ -22,10 +22,12 @@ Images and download links point at https://plainboard.app so the file can stand 
   <a href="https://plainboard.app/api/download/mac">Download for macOS</a>
   ·
   <a href="https://plainboard.app">Website</a>
+  ·
+  <a href="https://plainboard.app/donate">Donate</a>
 </p>
 
 <p align="center">
-  Text · Link · File · Image &nbsp;·&nbsp; Bookmarks &nbsp;·&nbsp; Free · Supporter one-time
+  Text · Link · File · Image &nbsp;·&nbsp; Bookmarks &nbsp;·&nbsp; Free
 </p>
 
 <p align="center">
@@ -69,21 +71,13 @@ Recent macOS versions can show clipboard items in Spotlight (`Command-Space`, th
 
 Use Plainboard when history is part of how you work: type and app filters, file and image previews, bookmarks, retention settings, and a menu bar you can open on purpose.
 
-## Pricing
+## Free & optional support
 
-Start free. Upgrade to Supporter when you need more.
+Plainboard is free to use. There are no plans, subscriptions, or license keys.
 
-|           | Free           | Supporter              |
-| --------- | -------------- | ---------------------- |
-| Bookmarks | Up to 100      | Unlimited              |
-| History   | Up to 360 days | Unlimited retention    |
-| Export    | Up to 360 days | All recorded history   |
-| Devices   | —              | Up to 3 macOS devices  |
-| Price     | Included       | **$5** one-time        |
-
-Supporter is not a subscription. It includes future macOS updates and upcoming features. After checkout you get a license key by email. 7-day refund, no questions asked: email [support@plainboard.app](mailto:support@plainboard.app) with the address used at checkout.
-
-[View pricing](https://plainboard.app/pricing)
+If it saves you time, you can support development with an ETH donation at
+[plainboard.app/donate](https://plainboard.app/donate). Donations are voluntary
+and unlock nothing — they just keep the lights on.
 
 ## Languages
 
